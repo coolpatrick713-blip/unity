@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Unity - Desarrollo de Videojuegos</title>
+  <style>
+    /* ====== ESTILOS GENERALES ====== */
+    body {
+      background: linear-gradient(135deg, #0d0d0d, #1c1c1c);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #eaeaea;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ====== CABECERA ====== */
+    header {
+      background: linear-gradient(90deg, #000, #111);
+      border-bottom: 4px solid #00ffcc;
+      padding: 30px 20px;
+      box-shadow: 0 0 25px #00ffcc80;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .cabecera-contenido {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+    }
+
+    .cabecera-contenido img {
+      width: 90px;
+      border-radius: 12px;
+      box-shadow: 0 0 25px #00ffcc;
+      animation: flotar 3s infinite ease-in-out;
+    }
+
+    @keyframes flotar {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 48px;
+      font-style: italic;
+      color: #00ffcc;
+      text-shadow: 0 0 15px #00ccff, 0 0 30px #0099ff;
+    }
+
+    /* ====== CUADRO DE NEON AZUL ====== */
+    .neon-box {
+      background: rgba(0, 170, 255, 0.07);
+      border: 2px solid #00aaff;
+      border-radius: 12px;
+      padding: 15px 20px;
+      font-size: 17px;
+      line-height: 1.6;
+      color: #eaeaea;
+      text-align: justify;
+      margin: 15px auto;
+      box-shadow: 0 0 15px #00aaff, 0 0 35px #0099ff;
+      animation: neonPulseBlue 2s infinite alternate;
+      max-width: 650px;
+    }
+
+    @keyframes neonPulseBlue {
+      from {
+        box-shadow: 0 0 10px #00aaff, 0 0 20px #0099ff;
+      }
+      to {
+        box-shadow: 0 0 25px #00ccff, 0 0 50px #0099ff, 0 0 70px #00aaff;
+      }
+    }
+
+    /* ====== NAVEGACION ====== */
+    nav {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+      color: #00ffaa;
+      transition: 0.3s;
+      padding: 8px 15px;
+      border-radius: 6px;
+    }
+
+    nav a:hover {
+      background: #00ffaa;
+      color: #000;
+      box-shadow: 0 0 15px #00ffaa, 0 0 25px #00ffaa;
+    }
+
+    /* ====== SECCIONES ====== */
+    section {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #00ffaa;
+      text-transform: uppercase;
+      text-shadow: 0 0 12px #00ffaa, 0 0 24px #00ffcc;
+    }
+
+    /* ====== PIE DE PAGINA ====== */
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+      border-top: 3px solid #00ffaa;
+      box-shadow: 0 0 25px #00ffaa80;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CABECERA -->
+  <header>
+    <div class="cabecera-contenido">
+      <img src="unity prototipo/imagenes/descarga (1).png" alt="Logo Unity">
+      <h1>🎮 Unity - Desarrollo de Videojuegos 🎮</h1>
+      <p class="neon-box">
+        Unity es una de las plataformas más potentes y versátiles para crear videojuegos en 2D, 
+        3D, realidad aumentada y virtual. Con ella, tu visión se convierte en experiencias 
+        interactivas que conquistan PC, consolas y móviles. 🎮
+      </p>
+    </div>
+    <nav>
+      <a href="accion.html">Acción</a>
+      <a href="aventura.html">Aventura</a>
+      <a href="simulacion.html">Simulación</a>
+    </nav>
+  </header>
+
+  <!-- SECCION: ¿Qué es Unity? -->
+  <section id="queesunity">
+    <h2>¿Qué es Unity?</h2>
+    <p class="neon-box">
+      Unity es una plataforma de desarrollo interactiva que permite crear videojuegos, aplicaciones
+      de realidad aumentada (AR) y realidad virtual (VR). Con una potente combinación de herramientas
+      gráficas y físicas, Unity es ideal para crear experiencias tanto para PC como para dispositivos móviles.
+      Es utilizada por desarrolladores de todos los niveles debido a su interfaz amigable y su amplia comunidad.
+    </p>
+    <img src="imagenes/unity-logo.png" alt="Logo de Unity" style="width: 200px; border-radius: 12px;">
+  </section>
+
+  <!-- PIE DE PAGINA -->
+  <footer>
+    <p>&copy; 2025 Unity - Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
